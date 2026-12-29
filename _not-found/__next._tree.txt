@@ -1,4 +1,4 @@
-:HL["/mall-pos-app/_next/static/chunks/0fy4gmirmoomf.css","style"]
+:HL["/mall-pos-app/_next/static/chunks/2w_l4ludw6r6m.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"pDtRbYd7LMYZWqX_-o5NE","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"TCfinDVi0F-2ykDWEvhAy","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
